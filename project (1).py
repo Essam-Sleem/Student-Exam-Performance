@@ -120,11 +120,6 @@ def handle_outliers(df):
 def fix_pass_fail_labels(df):
     print("\n7. Fixing Pass/Fail Labels:")
 
-    # Commented out to prevent overwriting the true target labels in the dataset.
-    # If overridden, Pass/Fail becomes a trivial threshold of Previous Exam Score >= 50,
-    # destroying the machine learning modeling relationship.
-    # df['Pass/Fail'] = (df['Previous Exam Score'] >= 50).astype(int)
-
     print(" Pass/Fail column preserved to maintain true target integrity.")
     print("-"*40)
 
